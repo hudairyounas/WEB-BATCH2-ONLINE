@@ -358,7 +358,7 @@ Open `http://localhost:5173` → you should see **🟢 Connected** and a Socket 
 - Tip: you can start with `useState(socket.connected)` instead of `useState(false)`. This way, if the socket is already connected before the listener is added, the screen still shows the correct status.
 
 ---
-
+<!--  -->
 ## ✅ Quick Summary
 
 - **Socket.IO** = an open, two-way, real-time connection (a phone call, not a letter).
